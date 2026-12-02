@@ -127,3 +127,20 @@ nav a:hover {
         margin: 5px;
     }
 }
+.resume-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: transparent;
+    color: #38bdf8;
+    border: 2px solid #38bdf8;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #38bdf8;
+    color: #020617;
+}
